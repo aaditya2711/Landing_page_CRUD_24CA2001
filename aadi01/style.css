@@ -1,0 +1,198 @@
+/* Reset and basic styling */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: #111827;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #38bdf8;
+}
+
+
+/* Form Section */
+
+.form-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.form-section input {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    width: 220px;
+    background: #1e293b;
+    color: #e2e8f0;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.form-section input::placeholder {
+    color: #94a3b8;
+}
+
+.form-section button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+#addBtn {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+#updateBtn {
+    background: #a78bfa;
+    color: #0f172a;
+}
+
+.form-section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+
+/* Table Section */
+
+.table-section {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+th,
+td {
+    padding: 14px 20px;
+    text-align: left;
+}
+
+th {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+td {
+    border-bottom: 1px solid #334155;
+}
+
+button.edit {
+    background: #f59e0b;
+    color: white;
+}
+
+button.delete {
+    background: #ef4444;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+
+/* View Modal Styling */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #1e293b;
+    color: #e2e8f0;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: left;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    animation: slideIn 0.4s ease;
+}
+
+.modal-content h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.modal-content p {
+    margin-bottom: 20px;
+}
+
+.close {
+    position: absolute;
+    top: 18px;
+    right: 30px;
+    font-size: 36px;
+    cursor: pointer;
+    color: #ef4444;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* Responsive */
+
+@media screen and (max-width: 768px) {
+    .form-section {
+        flex-direction: column;
+    }
+    table {
+        width: 95%;
+    }
+    .modal-content {
+        width: 90%;
+    }
+}

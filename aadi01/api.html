@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional CRUD Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>BCA STAFF ROLL NO = 24CA2001</h1>
+    </header>
+
+    <main>
+        <!-- Form & Search Section -->
+        <section class="controls">
+            <div class="form-section">
+                <input type="text" id="name" placeholder="Enter Name">
+                <input type="email" id="email" placeholder="Enter Email">
+                <button id="addBtn" onclick="addUser()">Add User</button>
+                <button id="updateBtn" onclick="updateUser()" disabled>Update User</button>
+            </div>
+            <div class="search-section">
+                <input type="text" id="searchInput" placeholder="Search by name or email" onkeyup="searchUser()">
+            </div>
+        </section>
+
+        <!-- Table Section -->
+        <section class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>City</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="userTable"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- VIEW USER MODAL -->
+    <div id="viewModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Staff Details 01</h2>
+            <div id="viewData"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
